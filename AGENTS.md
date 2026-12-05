@@ -20,3 +20,8 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## Reviewing drafts
+
+- Point to a spot in a draft by quoting its sentence. Ben writes in Obsidian, which shows no line numbers.
+- The `writtenBy` label covers only the post body. Claude may write the frontmatter `description` of a ✍️ post, and the post stays ✍️.
