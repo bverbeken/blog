@@ -2,7 +2,7 @@
 title: 'Weirdly proud'
 description: "Francis Halzen, a man from my home town Tienen, won the Nobel Prize in Physics. I have nothing to do with him, but after 55 years in the US he still sounds like Tienen, and I feel weirdly proud."
 pubDate: 2026-12-12
-writtenBy: human
+writtenBy: assisted
 ---
 
 A man from Tienen, the small town where I grew up, just won the Nobel Prize in Physics.
